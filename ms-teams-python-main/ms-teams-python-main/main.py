@@ -38,7 +38,7 @@ def main(message):
     else:
         print("Message sending Failed")
 
-
+#new update
 if __name__ == "__main__":
     message = "Hello World!"
     main(message)
