@@ -11,7 +11,7 @@ def get_headers(bearer_token):
         "Authorization": f"Bearer {bearer_token}",
         "ConsistencyLevel": "eventual",
     }
-
+#new_lines_denerated
 
 def get_token_for_user_application(client_id, tenant_id, username, password):
     """
@@ -44,6 +44,7 @@ def get_token_for_client_application(client_id, client_secret, tenant_id):
         "&scope=https%3A//graph.microsoft.com/.default"
     )
     headers = {}
+#new_lines_denerated
 
     resp = requests.request("POST", url, headers=headers, data=payload)
     if resp.status_code != 200:
@@ -61,6 +62,7 @@ def get_signedin_user_data(bearer_token):
 
     json_resp = resp.json()
     return json_resp
+#new_lines_denerated
 
 
 def get_ms_teams_users(bearer_token, filters=""):
@@ -82,6 +84,7 @@ def get_ms_teams_users(bearer_token, filters=""):
         return json_resp["value"]
     except KeyError as err:
         return []
+#new_lines_denerated
 
 
 def send_message_to_ms_teams_user(bearer_token, sender_ms_team_id, user_ms_teams_id, message):
