@@ -31,7 +31,7 @@ def get_token_for_user_application(client_id, tenant_id, username, password):
         return None
     return resp.json()["access_token"]
 
-
+#pythoncode added
 def get_token_for_client_application(client_id, client_secret, tenant_id):
     """
     Get Token on behalf of a client application using client_secret/client_id
@@ -51,6 +51,7 @@ def get_token_for_client_application(client_id, client_secret, tenant_id):
         return None
     return resp.json()["access_token"]
 
+#pythoncode added
 
 def get_signedin_user_data(bearer_token):
     """
@@ -59,6 +60,7 @@ def get_signedin_user_data(bearer_token):
 
     resp = requests.get(f"https://graph.microsoft.com/v1.0/me",
                         headers=get_headers(bearer_token))
+#pythoncode added
 
     json_resp = resp.json()
     return json_resp
